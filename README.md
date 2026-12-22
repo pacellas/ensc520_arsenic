@@ -5,7 +5,7 @@ ENSC 520 · Risk Assessment
 
 ## Students: start here
 
-**[Open the assignment in Google Colab](https://colab.research.google.com/github/YOUR-USERNAME/YOUR-REPO/blob/main/arsenic_well_water_risk_assessment.ipynb)**
+**[Open the assignment in Google Colab](https://colab.research.google.com/github/pacellas/ensc520_arsenic/blob/main/arsenic_well_water_risk_assessment.ipynb)**
 
 When it opens, choose **File > Save a copy in Drive** before you do anything else, and work in your copy. You need a Google account. You don't need to install anything, and you don't need to know how to code.
 
